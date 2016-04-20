@@ -1,4 +1,3 @@
-Welcome to the assignment-2 wiki!
 Leanna Lo
 Apache MINA
 	The point of this project is to help users develop high performance and high scalability network applications easily. It is also used so that rapid network application development is available to unify API for various transport types, filter interface as an extension point, overload shielding and traffic throttling, unit testability using mock objects, JMX manageability, stream-based I/O support, integration with well-known containers, and smooth migration from Netty. It has helped many people with communication servers and multiplayer game servers. 
